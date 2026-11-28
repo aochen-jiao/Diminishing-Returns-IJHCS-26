@@ -27,11 +27,11 @@ Please cite:
 
 ## Contents
 
-| Conditions | Scene | What the participant does |
-| --- | --- | --- |
-| **Sequential Speech** (unimodal baseline) | `Assets/Scenes/SequentialSpeech.unity` | Describes the event verbally inside the virtual room. Nothing is drawn or logged in-app. |
-| **Sequential Multimodal** | `Assets/Scenes/SequentialMultimodal/*.unity` | Speaks while an *information-block panel* prompts each block in turn. Grabs motion bars on a *timeline* to set order, simultaneity and duration. |
-| **Parallel Multimodal** | `Assets/Scenes/ParallelMultimodal.unity` | Names objects by speech and fixates their start position with gaze. Demonstrates trajectories by grabbing and moving the balls with the hands. |
+| Conditions | Scene |
+| --- | --- |
+| **Sequential Speech** (unimodal baseline) | `Assets/Scenes/SequentialSpeech.unity` |
+| **Sequential Multimodal** | `Assets/Scenes/SequentialMultimodal/*.unity` |
+| **Parallel Multimodal** | `Assets/Scenes/ParallelMultimodal.unity` |
 
 The Sequential Multimodal panel changes with the event type:
 
