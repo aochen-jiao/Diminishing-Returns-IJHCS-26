@@ -64,11 +64,10 @@ All packages are declared in `Packages/manifest.json`. Unity resolves them the f
 - Making a **pointing hand pose** shows a finger ray (`RayPointSpawner`) that offers the same spawn actions.
 - The participant **grabs a ball** (hand grab or distance grab) and moves it to demonstrate the trajectory. `TrajectoryVisualizer` draws the path while the ball is held.
 
-## Experimenter keyboard controls
+### Experimenter keyboard controls
 
 | Scene | Key | Action |
 | --- | --- | --- |
-| Sequential Multimodal | `Space` | Start / stop the panel-interaction timer (`PanelLogger`) |
 | Parallel Multimodal | `Space` | Start / stop the trial timer and trajectory recording (`ExperimentSceneManager`) |
 | | `P` | Pause / resume the whole scene (`Time.timeScale`) |
 | | `Y` | **WoZ**: spawn a ball (+ hidden start point) at the gaze hit point |
