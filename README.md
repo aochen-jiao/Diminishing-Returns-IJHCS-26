@@ -56,7 +56,7 @@ Sequential Speech and Parallel Multimodal use one scene for all four events.
 
 All packages are declared in `Packages/manifest.json`. Unity resolves them the first time you open the project.
 
-## Using the interfaces
+## Using Wizard-of-Oz interfaces for parallel multimodal condition 
 
 ### Parallel Multimodal: speech + gaze + gesture
 - An **eye-gaze ray** (`EyeTrackingRay`) shows where the participant is fixating. It reads raw Quest Pro eye poses from `OVRPlugin`, falls back to `OVREyeGaze`, then to head-forward.
