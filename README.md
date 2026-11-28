@@ -1,6 +1,6 @@
-# Dynamic-Conversation-Meta-XR
+# Multimodal dynamic event expression in mixed reality
 
-Mixed-reality interfaces for **expressing dynamic events** with speech, gaze and gesture. The study conditions for:
+User interfaces for expressing dynamic events with speech, gaze, and gesture in MR. The study conditions for:
 
 > Aochen Jiao, Yuxuan Li, Youpeng Zhang, Hsin-Yi Wang, Jiaxuan Wang, Weitao Xu, Eduardo Velloso, Nuwan Janaka, Shengdong Zhao.
 > **Exploring diminishing returns for multimodal dynamic event expression in mixed reality.**
@@ -13,15 +13,14 @@ Please cite:
 
 ```bibtex
 @article{jiao2027diminishing,
-  title   = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
-  author  = {Jiao, Aochen and Li, Yuxuan and Zhang, Youpeng and Wang, Hsin-Yi and Wang, Jiaxuan and
-             Xu, Weitao and Velloso, Eduardo and Janaka, Nuwan and Zhao, Shengdong},
-  journal = {International Journal of Human-Computer Studies},
-  volume  = {219},
-  pages   = {103967},
-  year    = {2027},
-  publisher={Elsevier}
-  doi     = {10.1016/j.ijhcs.2026.103967}
+  title     = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
+  author    = {Jiao, Aochen and Li, Yuxuan and Zhang, Youpeng and Wang, Hsin-Yi and Wang, Jiaxuan and Xu, Weitao and Velloso, Eduardo and Janaka, Nuwan and Zhao, Shengdong},
+  journal   = {International Journal of Human-Computer Studies},
+  volume    = {219},
+  pages     = {103967},
+  year      = {2027},
+  publisher ={Elsevier}
+  doi       = {10.1016/j.ijhcs.2026.103967}
 }
 ```
 ---
