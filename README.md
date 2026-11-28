@@ -7,11 +7,23 @@ Mixed-reality interfaces for **expressing dynamic events** with speech, gaze and
 > *International Journal of Human–Computer Studies*, 219 (2027) 103967.
 > https://doi.org/10.1016/j.ijhcs.2026.103967
 
-The paper splits a dynamic event into five information blocks (**object, point, time, motion, interaction**). It then compares three ways of expressing an event in MR: *Sequential Speech*, *Sequential Multimodal* and *Parallel Multimodal*. Events come at four complexity levels: single object, synchronous two objects, asynchronous two objects, and two objects with a collision. This repository contains the Unity implementation of the three expression interfaces.
+## Citation
 
-> [!NOTE]
-> This is the **interface-only** release. The pre-scripted stimulus animations, their per-event variants and practice trials, the paper-figure scenes, and all participant logs are **not** included. You get the interfaces themselves, ready to reuse or to pair with your own stimuli.
+Please cite:
 
+```bibtex
+@article{jiao2027diminishing,
+  title   = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
+  author  = {Jiao, Aochen and Li, Yuxuan and Zhang, Youpeng and Wang, Hsin-Yi and Wang, Jiaxuan and
+             Xu, Weitao and Velloso, Eduardo and Janaka, Nuwan and Zhao, Shengdong},
+  journal = {International Journal of Human-Computer Studies},
+  volume  = {219},
+  pages   = {103967},
+  year    = {2027},
+  publisher={Elsevier}
+  doi     = {10.1016/j.ijhcs.2026.103967}
+}
+```
 ---
 
 ## Contents
