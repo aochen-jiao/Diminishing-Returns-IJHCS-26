@@ -35,11 +35,11 @@ Please cite:
 
 The Sequential Multimodal panel changes with the event type:
 
-| Paper event | Panel scene | Blocks shown |
-| --- | --- | --- |
-| Event 1: single ball | `SequentialMultimodal/SingleObject.unity` | A object · B start · C motion · D end |
-| Event 2: two balls, synchronous<br>Event 3: two balls, asynchronous | `SequentialMultimodal/TwoObject.unity` | A1/A2 · B1/B2 · C1/C2 · D1/D2 (one row per object) |
-| Event 4: two balls, collision | `SequentialMultimodal/TwoObjectInteraction.unity` | Same, plus motion split into *before* (C) / *after* (C′) the **Interaction** anchor |
+| Paper event | Panel scene |
+| --- | --- |
+| Event 1: single ball | `SequentialMultimodal/SingleObject.unity` |
+| Event 2: two balls, synchronous<br>Event 3: two balls, asynchronous | `SequentialMultimodal/TwoObject.unity` |
+| Event 4: two balls, collision | `SequentialMultimodal/TwoObjectInteraction.unity` |
 
 Sequential Speech and Parallel Multimodal use one scene for all four events.
 
