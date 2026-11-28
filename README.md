@@ -19,7 +19,7 @@ Please cite:
   volume    = {219},
   pages     = {103967},
   year      = {2027},
-  publisher ={Elsevier}
+  publisher = {Elsevier},
   doi       = {10.1016/j.ijhcs.2026.103967}
 }
 ```
@@ -27,11 +27,11 @@ Please cite:
 
 ## Contents
 
-| Condition (paper §4–5) | Scene | What the participant does |
+| Conditions | Scene | What the participant does |
 | --- | --- | --- |
-| **Sequential Speech** (unimodal baseline, Fig. 4a) | `Assets/Scenes/SequentialSpeech.unity` | Describes the event verbally inside the virtual room. Nothing is drawn or logged in-app. |
-| **Sequential Multimodal** (Fig. 3, Fig. 4b) | `Assets/Scenes/SequentialMultimodal/*.unity` | Speaks while an *information-block panel* prompts each block in turn. Grabs motion bars on a *timeline* to set order, simultaneity and duration. |
-| **Parallel Multimodal** (Fig. 2, Fig. 4c) | `Assets/Scenes/ParallelMultimodal.unity` | Names objects by speech and fixates their start position with gaze. Demonstrates trajectories by grabbing and moving the balls with the hands. |
+| **Sequential Speech** (unimodal baseline) | `Assets/Scenes/SequentialSpeech.unity` | Describes the event verbally inside the virtual room. Nothing is drawn or logged in-app. |
+| **Sequential Multimodal** | `Assets/Scenes/SequentialMultimodal/*.unity` | Speaks while an *information-block panel* prompts each block in turn. Grabs motion bars on a *timeline* to set order, simultaneity and duration. |
+| **Parallel Multimodal** | `Assets/Scenes/ParallelMultimodal.unity` | Names objects by speech and fixates their start position with gaze. Demonstrates trajectories by grabbing and moving the balls with the hands. |
 
 The Sequential Multimodal panel changes with the event type:
 
@@ -56,26 +56,7 @@ Sequential Speech and Parallel Multimodal use one scene for all four events.
 
 All packages are declared in `Packages/manifest.json`. Unity resolves them the first time you open the project.
 
-## Getting started
-
-1. Clone the repository and open the folder with Unity Hub (Unity 2022.3.43f1).
-2. Wait for package import. If prompted, let the Meta XR SDK apply its recommended project settings.
-3. Connect the headset through **Meta Quest Link**. For the gaze ray, turn on eye tracking for Link in the Meta Quest Link PC app (*Settings → Beta*), and enable eye tracking on the headset.
-4. Open one of the scenes above and press **Play**.
-
 ## Using the interfaces
-
-### Sequential Speech
-The participant sees the MR room and talks. The app records nothing. In the study, completion time came from the participant saying "start" and "end", and word count from the audio/video recordings.
-
-### Sequential Multimodal: information-block panel + timeline
-- **White blocks** are passive prompts reminding the participant what to say next (object → start point → motion → end point).
-- **Coloured motion bars** on the timeline are interactive (Meta Interaction SDK hand grab):
-  - grab the **bar** and drag it along the timeline to change onset / order (horizontal position), and to overlap bars for simultaneity;
-  - grab the bar's **handle** to stretch or shrink it to set duration (`ResizableBlock` deforms the bar's right edge to follow the handle).
-- In the interaction layout, the grey **Interaction** block is the anchor separating pre- and post-interaction motion. It can be shifted along the timeline.
-
-Each scene keeps a few inactive copies of its panel; only the active one is used.
 
 ### Parallel Multimodal: speech + gaze + gesture
 - An **eye-gaze ray** (`EyeTrackingRay`) shows where the participant is fixating. It reads raw Quest Pro eye poses from `OVRPlugin`, falls back to `OVREyeGaze`, then to head-forward.
@@ -122,23 +103,6 @@ Assets/
 ├── InteractionSDK/   ComprehensiveInteraction.prefab
 ├── Furniture_ges1/                            # 3D models for the virtual room
 └── XR/, XRI/, Oculus/, MetaXR/, Resources/, Plugins/, TextMesh Pro/   # SDK + project settings
-```
-
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{jiao2027diminishing,
-  title   = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
-  author  = {Jiao, Aochen and Li, Yuxuan and Zhang, Youpeng and Wang, Hsin-Yi and Wang, Jiaxuan and
-             Xu, Weitao and Velloso, Eduardo and Janaka, Nuwan and Zhao, Shengdong},
-  journal = {International Journal of Human-Computer Studies},
-  volume  = {219},
-  pages   = {103967},
-  year    = {2027},
-  doi     = {10.1016/j.ijhcs.2026.103967}
-}
 ```
 
 ## License
