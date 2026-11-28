@@ -87,29 +87,6 @@ Each scene keeps a few inactive copies of its panel; only the active one is used
 
 Keys are serialized fields, so you can rebind them in the Inspector.
 
-## Logged data
-
-Logs are written when Play mode stops (`OnApplicationQuit`). Their folders are git-ignored so participant data is never committed by accident.
-
-**Sequential Multimodal**: `Assets/PanelLogs/<SceneName>/InteractionLog_<yyyyMMdd_HHmmss>.csv`. One row per completed grab while the timer was running:
-
-```
-segmentLabel,interactionType,startTime,endTime,initialPosition,finalPosition,initialLength,finalLength
-```
-`interactionType` is `drag` (bar moved) or `scale` (handle moved). Positions and lengths are along the timeline in the panel's local units. Times are seconds of timer time.
-
-**Parallel Multimodal**: `Assets/ExperimentLogs/event_<yyyyMMdd_HHmmss>.json`:
-
-```jsonc
-{
-  "startPositions": [{ "objectName": "...", "t": 0.0, "p": {"x":0,"y":0,"z":0} }], // objects tagged "Start"
-  "endPositions":   [{ "objectName": "...", "t": 4.2, "p": {...} }],                // objects tagged "End"
-  "trajectories":   [{ "objectName": "...", "points": [{ "t": 0.0, "p": {...} }] }], // objects tagged "Movable"
-  "elapsedTime": 12.3
-}
-```
-Trajectory points are only sampled while the timer runs, and only when an object has moved more than `minPositionDelta` (default 0.1 mm). Each start/end marker is time-stamped when it first appears.
-
 ## Project structure
 
 ```
@@ -135,14 +112,6 @@ Assets/
 ├── Furniture_ges1/                            # 3D models for the virtual room
 └── XR/, XRI/, Oculus/, MetaXR/, Resources/, Plugins/, TextMesh Pro/   # SDK + project settings
 ```
-
-## Adding your own stimuli
-
-The interfaces don't depend on any particular stimulus. To run a study like the paper's:
-
-1. Build an animation scene for each event (e.g. two balls moving or colliding inside `Room.prefab`), then play it to the participant.
-2. Hide the animated objects and load the scene for the assigned condition, so the participant describes the event from memory.
-3. Pick the Sequential Multimodal panel that matches the event structure (see the table above).
 
 ## Citation
 
