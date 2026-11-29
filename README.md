@@ -1,7 +1,7 @@
 # Multimodal dynamic event expression in mixed reality
 User interfaces for expressing dynamic events with speech, gaze, and gesture in MR. These are the three study conditions of the paper below: *Sequential Speech*, *Sequential Multimodal* and *Parallel Multimodal*.
 
-- If you find any issues, please create a GitHub [issue](https://github.com/aochen-jiao/IJHCS-26/issues).
+- If you find any issues, please create a GitHub [issue](https://github.com/aochen-jiao/Dimishing-Returns-IJHCS-26/issues).
 
 
 ## Publications
