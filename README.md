@@ -5,7 +5,7 @@ User interfaces for expressing dynamic events with speech, gaze, and gesture in 
 
 
 ## Publications
-- [Exploring diminishing returns for multimodal dynamic event expression in mixed reality](https://doi.org/10.1016/j.ijhcs.2026.103967), IJHCS'27 (open access)
+- [Exploring diminishing returns for multimodal dynamic event expression in mixed reality](https://doi.org/10.1016/j.ijhcs.2026.103967), IJHCS (open access)
 ```bibtex
 @article{jiao2027diminishing,
   title     = {Exploring diminishing returns for multimodal dynamic event expression in mixed reality},
